@@ -3,7 +3,7 @@ let bypassTabs = new Set();
 chrome.runtime.onMessage.addListener((msg, sender) => {
     if (!sender.tab) return;
 
-    const tabId = sender.tab.id;
+    const tabId= sender.tab.id;
 
     if (msg.action === "OPEN_WARNING") {
         if (bypassTabs.has(tabId)) return;
